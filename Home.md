@@ -60,3 +60,16 @@ To store the multiplication of a string you can use the * sign:
     s1 = s1*4;
     cout<<s1;                 //Output will be "Hello WorldHello WorldHello WorldHello World"
 
+You can get the length of the String:
+
+    String s1;
+    s1 = "Hello World";
+    cout<<s1.length();        //Will give the output 11
+
+You can replace a part of the String with a character or a string:
+
+    String s1;
+    s1 = "Hello World";
+    s1.replace("ell","ELL");
+    cout<<s1;                 //Output will be "HELLo World"
+
