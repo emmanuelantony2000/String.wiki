@@ -73,3 +73,11 @@ You can replace a part of the String with a character or a string:
     s1.replace("ell","ELL");
     cout<<s1;                 //Output will be "HELLo World"
 
+You can count the number of instances of a character or s string:
+
+    String s1, s2;
+    s1 = "Hello World";
+    s2 = "Hello";
+    cout<<s1.instance('H');
+    cout<<s1.instance("He");
+    cout<<s1.instance(s2);
